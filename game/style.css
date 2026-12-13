@@ -1,0 +1,7 @@
+/* Deep Lantern Abyss page shell: the canvas is the whole game, letterboxed. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #01040c; height: 100%; }
+body { display: grid; place-items: center; font-family: Georgia, 'Times New Roman', serif; }
+#stage { position: relative; width: min(100vw, calc(100vh * 16 / 9)); }
+#sea { display: block; width: 100%; height: auto; background: #02101f; cursor: pointer; }
+#fallback { display: none; color: #bfe9ff; text-align: center; }
